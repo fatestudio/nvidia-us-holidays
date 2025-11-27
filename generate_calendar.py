@@ -97,7 +97,11 @@ def main():
     """Main function to generate the calendar file."""
     script_dir = Path(__file__).parent
     data_file = script_dir / 'data' / 'holidays.json'
-    output_file = script_dir / 'nvidia-us-holidays.ics'
+    
+    # Generate directly to docs/ for GitHub Pages
+    docs_dir = script_dir / 'docs'
+    docs_dir.mkdir(exist_ok=True)
+    output_file = docs_dir / 'nvidia-us-holidays.ics'
     
     if not data_file.exists():
         print(f"Error: Holidays data file not found at {data_file}")
@@ -112,15 +116,24 @@ def main():
         print("Error: No holidays found in data file")
         return 1
     
-    # Generate .ics file
+    # Generate .ics file directly to docs/
     generate_ics(holidays, output_file)
     
-    print(f"\nTo import into Google Calendar:")
-    print(f"1. Go to https://calendar.google.com")
-    print(f"2. Click the '+' next to 'Other calendars'")
-    print(f"3. Select 'Import'")
-    print(f"4. Choose the file: {output_file.name}")
-    print(f"5. Select your calendar and click 'Import'")
+    print(f"\n📅 Calendar Feed URLs:")
+    print(f"   WebCal: webcal://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics")
+    print(f"   HTTPS:  https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics")
+    print(f"\n📥 To subscribe in Google Calendar:")
+    print(f"   1. Go to https://calendar.google.com")
+    print(f"   2. Click the '+' next to 'Other calendars'")
+    print(f"   3. Select 'From URL'")
+    print(f"   4. Enter: https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics")
+    print(f"   5. Click 'Add calendar'")
+    print(f"\n💾 To import manually (one-time):")
+    print(f"   1. Go to https://calendar.google.com")
+    print(f"   2. Click the '+' next to 'Other calendars'")
+    print(f"   3. Select 'Import'")
+    print(f"   4. Choose the file: {output_file.name}")
+    print(f"   5. Select your calendar and click 'Import'")
     
     return 0
 

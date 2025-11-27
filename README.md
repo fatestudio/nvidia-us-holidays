@@ -13,27 +13,67 @@ The calendar includes:
 
 ## Quick Start
 
+### Subscribe to Calendar Feed (Recommended)
+
+**Subscribe for automatic updates:**
+1. Go to [Google Calendar](https://calendar.google.com)
+2. Click the `+` next to "Other calendars"
+3. Select "From URL"
+4. Enter: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+5. Click "Add calendar"
+
+The calendar will automatically update when holidays are added or modified.
+
+**Calendar Feed URLs:**
+- **WebCal:** `webcal://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- **HTTPS:** `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- **GitHub Raw:** `https://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/refs/heads/main/nvidia-us-holidays.ics`
+
+### Generate Calendar File Locally
+
 1. Generate the calendar file:
    ```bash
    python3 generate_calendar.py
    ```
 
-2. Import into Google Calendar:
+   This creates `docs/nvidia-us-holidays.ics` (used for both the calendar feed and manual import).
+
+2. Import manually (one-time import):
+   - Download from: `https://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/refs/heads/main/docs/nvidia-us-holidays.ics`
+   - Or use the file in `docs/nvidia-us-holidays.ics` after running the script
    - Go to [Google Calendar](https://calendar.google.com)
-   - Click the `+` next to "Other calendars" in the left sidebar
+   - Click the `+` next to "Other calendars"
    - Select "Import"
-   - Choose the generated `nvidia-us-holidays.ics` file
+   - Choose the downloaded `nvidia-us-holidays.ics` file
    - Select your calendar and click "Import"
 
 ## Usage
 
-### Generate Calendar File
+### Calendar Feed (Automatic Updates)
+
+Subscribe to the calendar feed for automatic updates:
+
+**Google Calendar:**
+- Use: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- Go to Google Calendar → "+" → "From URL" → Paste the URL
+
+**Apple Calendar:**
+- Use: `webcal://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- Or: Calendar app → File → New Calendar Subscription
+
+**Microsoft Outlook:**
+- Use: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- File → Account Settings → Internet Calendars → Add
+
+### Generate Calendar File Locally
 
 ```bash
 python3 generate_calendar.py
 ```
 
-This will create `nvidia-us-holidays.ics` in the repository root directory.
+This will:
+- Create `docs/nvidia-us-holidays.ics` (used for both calendar feed and manual download)
+- Display subscription URLs
 
 ### Import to Other Calendars
 
@@ -97,6 +137,21 @@ To add or update holidays and freedays:
 4. Re-import the calendar file into your calendar application
 
 **Note:** This calendar is based on the official [NVIDIA benefits page](https://www.nvidia.com/en-us/benefits/time-off). For the most up-to-date information, please refer to that page.
+
+## GitHub Pages Setup
+
+To enable the calendar feed, you need to enable GitHub Pages:
+
+1. Go to your repository settings on GitHub
+2. Navigate to "Pages" in the left sidebar
+3. Under "Source", select "Deploy from a branch"
+4. Choose "main" branch and "/docs" folder
+5. Click "Save"
+
+Once enabled, the calendar feed will be available at:
+- `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+
+The `generate_calendar.py` script generates the `.ics` file directly in the `docs/` directory for GitHub Pages.
 
 ## Requirements
 
