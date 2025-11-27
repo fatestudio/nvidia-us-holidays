@@ -19,7 +19,7 @@ The calendar includes:
 1. Go to [Google Calendar](https://calendar.google.com)
 2. Click the `+` next to "Other calendars"
 3. Select "From URL"
-4. Enter: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+4. Enter: `https://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/main/docs/nvidia-us-holidays.ics`
 5. Click "Add calendar"
 
 The calendar will automatically update when holidays are added or modified.
@@ -54,15 +54,15 @@ The calendar will automatically update when holidays are added or modified.
 Subscribe to the calendar feed for automatic updates:
 
 **Google Calendar:**
-- Use: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- Use: `https://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/main/docs/nvidia-us-holidays.ics`
 - Go to Google Calendar → "+" → "From URL" → Paste the URL
 
 **Apple Calendar:**
-- Use: `webcal://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- Use: `webcal://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/main/docs/nvidia-us-holidays.ics`
 - Or: Calendar app → File → New Calendar Subscription
 
 **Microsoft Outlook:**
-- Use: `https://fatestudio.github.io/nvidia-us-holidays/nvidia-us-holidays.ics`
+- Use: `https://raw.githubusercontent.com/fatestudio/nvidia-us-holidays/main/docs/nvidia-us-holidays.ics`
 - File → Account Settings → Internet Calendars → Add
 
 ### Generate Calendar File Locally
