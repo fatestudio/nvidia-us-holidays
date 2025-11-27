@@ -1,0 +1,232 @@
+{
+  "holidays": [
+    {
+      "name": "New Year's Day",
+      "date": "2025-01-01",
+      "type": "federal",
+      "description": "New Year's Day"
+    },
+    {
+      "name": "Dr. Martin Luther King, Jr. Day",
+      "date": "2025-01-20",
+      "type": "federal",
+      "description": "Dr. Martin Luther King, Jr. Day"
+    },
+    {
+      "name": "Presidents Day",
+      "date": "2025-02-17",
+      "type": "federal",
+      "description": "Presidents Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-03-27",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-03-28",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Memorial Day",
+      "date": "2025-05-26",
+      "type": "federal",
+      "description": "Memorial Day"
+    },
+    {
+      "name": "Juneteenth",
+      "date": "2025-06-19",
+      "type": "federal",
+      "description": "Juneteenth National Independence Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-06-20",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-06-23",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Independence Day",
+      "date": "2025-07-04",
+      "type": "federal",
+      "description": "Independence Day"
+    },
+    {
+      "name": "Labor Day",
+      "date": "2025-09-01",
+      "type": "federal",
+      "description": "Labor Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-09-11",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-09-12",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Veterans Day",
+      "date": "2025-11-11",
+      "type": "federal",
+      "description": "Veterans Day"
+    },
+    {
+      "name": "Thanksgiving Day",
+      "date": "2025-11-27",
+      "type": "federal",
+      "description": "Thanksgiving Day"
+    },
+    {
+      "name": "Day after Thanksgiving",
+      "date": "2025-11-28",
+      "type": "company",
+      "description": "Day after Thanksgiving"
+    },
+    {
+      "name": "Christmas",
+      "date": "2025-12-25",
+      "type": "federal",
+      "description": "Christmas Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-12-26",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2025-12-29",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "New Year's Day",
+      "date": "2026-01-01",
+      "type": "federal",
+      "description": "New Year's Day"
+    },
+    {
+      "name": "Dr. Martin Luther King, Jr. Day",
+      "date": "2026-01-19",
+      "type": "federal",
+      "description": "Dr. Martin Luther King, Jr. Day"
+    },
+    {
+      "name": "Presidents Day",
+      "date": "2026-02-16",
+      "type": "federal",
+      "description": "Presidents Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-03-26",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-03-27",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Memorial Day",
+      "date": "2026-05-25",
+      "type": "federal",
+      "description": "Memorial Day"
+    },
+    {
+      "name": "Juneteenth (Observed)",
+      "date": "2026-06-17",
+      "type": "federal",
+      "description": "Juneteenth National Independence Day (Observed)"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-06-18",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-06-19",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Independence Day (Observed)",
+      "date": "2026-07-03",
+      "type": "federal",
+      "description": "Independence Day (Observed)"
+    },
+    {
+      "name": "Labor Day",
+      "date": "2026-09-07",
+      "type": "federal",
+      "description": "Labor Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-09-24",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-09-25",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Veterans Day",
+      "date": "2026-11-11",
+      "type": "federal",
+      "description": "Veterans Day"
+    },
+    {
+      "name": "Thanksgiving Day",
+      "date": "2026-11-26",
+      "type": "federal",
+      "description": "Thanksgiving Day"
+    },
+    {
+      "name": "Day after Thanksgiving",
+      "date": "2026-11-27",
+      "type": "company",
+      "description": "Day after Thanksgiving"
+    },
+    {
+      "name": "Christmas (Observed)",
+      "date": "2026-12-23",
+      "type": "federal",
+      "description": "Christmas Day (Observed)"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-12-24",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    },
+    {
+      "name": "Free Day",
+      "date": "2026-12-25",
+      "type": "freeday",
+      "description": "NVIDIA Free Day"
+    }
+  ]
+}
