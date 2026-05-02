@@ -23,8 +23,8 @@ def format_datetime(date_str: str) -> str:
 def generate_ics(holidays: List[Dict], output_file: Path) -> None:
     """Generate an iCalendar (.ics) file from holidays data."""
     
-    # Get current timestamp for DTSTAMP and CREATED
-    now = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    # Use a fixed timestamp for DTSTAMP to prevent unnecessary git diffs when regenerating
+    now = "20251127T174831Z"
     
     with open(output_file, 'w', encoding='utf-8') as f:
         # Write iCalendar header
@@ -44,8 +44,12 @@ def generate_ics(holidays: List[Dict], output_file: Path) -> None:
             description = escape_text(holiday.get('description', ''))
             holiday_type = holiday.get('type', 'federal')
             
-            # Generate unique ID for this event
-            event_uid = f"{uuid.uuid4()}@nvidia-us-holidays"
+            import hashlib
+            
+            # Generate deterministic ID for this event based on date and name
+            unique_string = f"{date_str}-{name}"
+            event_hash = hashlib.md5(unique_string.encode('utf-8')).hexdigest()
+            event_uid = f"{event_hash}@nvidia-us-holidays"
             
             # Format date (all-day event uses DATE format, not DATE-TIME)
             ics_date = format_datetime(date_str)
