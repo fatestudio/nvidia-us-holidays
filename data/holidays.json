@@ -37,20 +37,20 @@
       "description": "Memorial Day"
     },
     {
-      "name": "Juneteenth",
-      "date": "2025-06-19",
+      "name": "Juneteenth (Observed)",
+      "date": "2025-06-18",
       "type": "federal",
-      "description": "Juneteenth National Independence Day"
+      "description": "Juneteenth National Independence Day (Observed)"
     },
     {
       "name": "Free Day",
-      "date": "2025-06-20",
+      "date": "2025-06-19",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
     {
       "name": "Free Day",
-      "date": "2025-06-23",
+      "date": "2025-06-20",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "Free Day",
-      "date": "2025-09-11",
+      "date": "2025-09-25",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
     {
       "name": "Free Day",
-      "date": "2025-09-12",
+      "date": "2025-09-26",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
@@ -97,20 +97,20 @@
       "description": "Day after Thanksgiving"
     },
     {
-      "name": "Christmas",
-      "date": "2025-12-25",
+      "name": "Christmas (Observed)",
+      "date": "2025-12-24",
       "type": "federal",
-      "description": "Christmas Day"
+      "description": "Christmas Day (Observed)"
     },
     {
       "name": "Free Day",
-      "date": "2025-12-26",
+      "date": "2025-12-25",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
     {
       "name": "Free Day",
-      "date": "2025-12-29",
+      "date": "2025-12-26",
       "type": "freeday",
       "description": "NVIDIA Free Day"
     },
