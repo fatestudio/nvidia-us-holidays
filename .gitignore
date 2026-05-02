@@ -42,6 +42,9 @@ Thumbs.db
 .coverage
 htmlcov/
 
+# Videos
+videos/
+
 # Keep docs/ directory (needed for GitHub Pages)
 !docs/
 !docs/*.ics
